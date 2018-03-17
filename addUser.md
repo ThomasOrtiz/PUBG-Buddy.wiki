@@ -1,6 +1,6 @@
+## Description
 Adds a user to the server's registery.
 usage:: <prefix>addUser <pubg username>
 
-## Examples =
-
+## Examples
 !pubg-addUser john
