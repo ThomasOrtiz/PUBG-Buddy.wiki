@@ -1,1 +1,14 @@
 [Commands](Commands)
+* Server Commands
+  * [addUser](addUser)
+  * [getServerDefaults](getServerDefaults)
+  * [removeUser](removeUser)
+  * [setServerDefaults](setServerDefaults)
+* Utility Commands
+  * [help](help)
+  * [info](info)
+  * [ping](ping)
+  * [shrug](shrug)
+* PUBG Commands
+  * [rank](rank)
+  * [top](top)
