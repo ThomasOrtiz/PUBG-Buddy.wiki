@@ -1,6 +1,7 @@
 ## Description
 Adds a user to the server's registery.
-usage:: <prefix>addUser <pubg username>
+
+usage:: `<prefix>addUser <pubg username>`
 
 ## Examples
-!pubg-addUser john
+`!pubg-addUser john`
