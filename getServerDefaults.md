@@ -5,7 +5,7 @@ Get the server defaults for pubg commands.
 `<prefix>getServerDefaults`
 
 ## Examples
-!pubg-getServerDefaults
+`!pubg-getServerDefaults`
 
 
 
