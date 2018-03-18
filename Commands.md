@@ -1,3 +1,5 @@
+Visit the [Parameter Explanation](Parameter-Explanation) page to understand how command parameters work.
+
 # Command List
 
 ## Server Commands
