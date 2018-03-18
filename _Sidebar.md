@@ -1,4 +1,4 @@
-[Home]()
+[Home](home)
 
 [Commands](Commands)
 * [Parameter Explanation](Parameter-Explanation)
