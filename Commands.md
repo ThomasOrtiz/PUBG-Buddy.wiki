@@ -1,18 +1,18 @@
 # Command List
 
 ## Server Commands
-* addUser 
-* getServerDefaults
-* removeUser
-* setServerDefaults
+* [addUser](addUser)
+* [getServerDefaults](getServerDefaults)
+* [removeUser](removeUser)
+* [setServerDefaults](setServerDefaults)
 
 ## Utility Commands
-* help
-* info
-* ping
-* shrug
+* [help](help)
+* [info](info)
+* [ping](ping)
+* [shrug](shrug)
 
 
 ## PUBG Commands
-* rank
-* top
+* [rank](rank)
+* [top](top)
