@@ -1,4 +1,5 @@
-[Home](home)
+[Home]()
+
 [Commands](Commands)
 * [Parameter Explanation](Parameter-Explanation)
 * Server Commands
