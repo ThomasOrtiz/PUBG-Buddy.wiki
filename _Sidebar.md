@@ -1,5 +1,5 @@
 [Commands](Commands)
-* [Parameter Explanation](ParameterExplanation)
+* [Parameter Explanation](Parameter-Explanation)
 * Server Commands
   * [addUser](addUser)
   * [getServerDefaults](getServerDefaults)
