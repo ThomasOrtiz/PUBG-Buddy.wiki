@@ -18,3 +18,7 @@ Visit the [Parameter Explanation](Parameter-Explanation) page to understand how 
 ## PUBG Commands
 * [rank](rank)
 * [top](top)
+* [getSeasons](getSeasons)
+* [getRegions](getRegions)
+* [getModes](getModes)
+* [getSquadSizes](getSquadSizes)
