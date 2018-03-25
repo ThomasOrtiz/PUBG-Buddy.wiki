@@ -1,8 +1,8 @@
 ## Description
-Returns all available modes to use as parameters.
+Returns all available seasons to use as parameters.
 
 ## Usage 
-`<prefix>getModes`
+`<prefix>getSeasons`
 
 ## Examples 
-`!pubg-getModes`
+`!pubg-getSeasons`
