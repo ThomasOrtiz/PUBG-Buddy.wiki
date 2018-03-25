@@ -1,3 +1,12 @@
+## Available parameter values
+See available parameters for each type of parameter by calling the following commands: 
+
+* [getSeasons](getSeasons)
+* [getRegions](getRegions)
+* [getModes](getModes)
+* [getSquadSizes](getSquadSizes)
+
+
 ## Type of parameters
 **required** -- `<parameter>`
 
