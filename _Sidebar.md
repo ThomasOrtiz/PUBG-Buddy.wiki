@@ -15,3 +15,7 @@
 * PUBG Commands
   * [rank](rank)
   * [top](top)
+  * [getSeasons](getSeasons)
+  * [getRegions](getRegions)
+  * [getModes](getModes)
+  * [getSquadSizes](getSquadSizes)
