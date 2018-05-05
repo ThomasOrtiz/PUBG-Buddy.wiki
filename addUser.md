@@ -2,7 +2,9 @@
 Adds a user to the server's registery.
 
 ## Usage
-`<prefix>addUser <pubg username>`
+`<prefix>removeUser <username ...> [region=(na | as | kr/jp | kakao | sa | eu | oc | sea)]`
 
 ## Examples
-`!pubg-addUser john`
+'!pubg-removeUser john',
+'!pubg-removeUser john jane',
+'!pubg-removeUser john region=na'
