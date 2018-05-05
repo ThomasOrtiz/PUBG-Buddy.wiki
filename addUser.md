@@ -5,6 +5,8 @@ Adds a user to the server's registery.
 `<prefix>removeUser <username ...> [region=(na | as | kr/jp | kakao | sa | eu | oc | sea)]`
 
 ## Examples
-'!pubg-removeUser john',
-'!pubg-removeUser john jane',
-'!pubg-removeUser john region=na'
+`!pubg-addUser john`,
+
+`!pubg-addUser john jane`,
+
+`!pubg-addUser john region=na`
