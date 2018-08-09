@@ -19,8 +19,8 @@ Gets the top "x" players registered in the server
 
 `!pubg-top 5 season=2018-03`
 
-`!pubg-top 5 season=2018-03 region=na`
+`!pubg-top 5 season=2018-03 region=pc-na`
 
-`!pubg-top 5 season=2018-03 region=na squadSize=4`
+`!pubg-top 5 season=2018-03 region=pc-na`
 
-`!pubg-top 5 season=2018-03 region=na squadSize=4 mode=tpp`
+`!pubg-top 5 season=2018-03 region=pc-na mode=SQUAD_FPP`
