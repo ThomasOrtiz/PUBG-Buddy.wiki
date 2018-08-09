@@ -7,6 +7,7 @@ Visit the [Parameter Explanation](Parameter-Explanation) page to understand how 
 * [getServerDefaults](getServerDefaults)
 * [removeUser](removeUser)
 * [setServerDefaults](setServerDefaults)
+* [register](register)
 
 ## Utility Commands
 * [help](help)
@@ -18,7 +19,8 @@ Visit the [Parameter Explanation](Parameter-Explanation) page to understand how 
 ## PUBG Commands
 * [rank](rank)
 * [top](top)
-* [getSeasons](getSeasons)
-* [getRegions](getRegions)
-* [getModes](getModes)
-* [getSquadSizes](getSquadSizes)
+* [seasons](getSeasons)
+* [regions](getRegions)
+* [modes](getModes)
+* [drop](drop)
+* [matches](matches)
