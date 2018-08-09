@@ -7,6 +7,7 @@
   * [getServerDefaults](getServerDefaults)
   * [removeUser](removeUser)
   * [setServerDefaults](setServerDefaults)
+  * [register](register)
 * Utility Commands
   * [help](help)
   * [info](info)
@@ -15,7 +16,8 @@
 * PUBG Commands
   * [rank](rank)
   * [top](top)
-  * [getSeasons](getSeasons)
-  * [getRegions](getRegions)
-  * [getModes](getModes)
-  * [getSquadSizes](getSquadSizes)
+  * [seasons](getSeasons)
+  * [regions](getRegions)
+  * [modes](getModes)
+  * [matches](matches)
+  * [drop](drop)
